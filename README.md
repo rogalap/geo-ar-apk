@@ -24,8 +24,17 @@ Dane mogą być niedokładne lub nieaktualne. Nie wchodź na ich podstawie do sz
 
 ## Źródła danych
 
-- © autorzy [OpenStreetMap](https://www.openstreetmap.org/copyright), licencja ODbL
-- Państwowy Instytut Geologiczny – PIB; GUGiK; Geoportal Dolny Śląsk
+- © współtwórcy OpenStreetMap (© OpenStreetMap contributors), https://www.openstreetmap.org/copyright
+- Państwowy Instytut Geologiczny – PIB (Szczegółowa Mapa Geologiczna Polski 1:50 000, baza CBDG); GUGiK; Geoportal Dolny Śląsk
 - polska Wikipedia (skróty artykułów), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pl); Wikidata; Yale Bright Star Catalogue
 - produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved
 - krój pisma Manrope, licencja OFL
+
+## Dane z OpenStreetMap
+
+Przetworzone dane OpenStreetMap z każdej wersji aplikacji są dostępne na licencji
+[Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/) jako plik `geo-ar-<wersja>-osm.zip`
+przy wydaniu (punkty, ulice i budynki, szlaki, korytarze; CSV, współrzędne EPSG:2180).
+Paczki danych regionów mają taki plik przy swoim wydaniu: `geo-ar-<paczka>-<data>-osm.zip`.
+
+Pełne podpisy źródeł są w aplikacji: Menu → „Źródła i wersja”.
